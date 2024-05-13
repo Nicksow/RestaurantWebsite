@@ -9,8 +9,8 @@ export default function MenuComponent() {
             <div className="flex-1 flex flex-col p-4 relative border-r-2" style={{backgroundImage:`url(${takeaway})`,backgroundSize:"cover"}}>
                 <div className="absolute inset-0 bg-black opacity-25"></div>
                 <div className="text-4xl font-bold flex-1 text-center content-center relative" >
-                    <h1 className="text-orange-250">Menu</h1>
-                    <h1 className="text-5xl text-white">A Emporter</h1>
+                    <h1 className="text-orange-1050">Menu</h1>
+                    <h1 className="text-5xl text-white-1050">A Emporter</h1>
                     <h1 className="text-xl"> -10% sur les commandes à emporter</h1>
                     <h2 className="text-sm">Pas de carte en dessous de 20€</h2>
                 </div>
@@ -22,8 +22,8 @@ export default function MenuComponent() {
                  style={{backgroundImage: `url(${restaurantImage3})`, backgroundSize: "cover"}}>
                 <div className="absolute inset-0 bg-black opacity-25"></div>
                 <div className="text-4xl font-bold flex-1 text-center content-center relative">
-                    <h1 className="text-orange-250">Menu</h1>
-                    <h1 className="text-5xl text-white">Sur Place</h1>
+                    <h1 className="text-orange-1050">Menu</h1>
+                    <h1 className="text-5xl text-white-1050">Sur Place</h1>
                 </div>
                 <div className="flex-1 m-auto content-center relative">
                     <Button className="bg-orange-400 text-xl text-black w-60 h-16 rounded-lg">Découvrir</Button>
