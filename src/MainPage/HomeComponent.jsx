@@ -15,7 +15,7 @@ export default function HomeComponent(){
         handleFadeIn(); // Appeler la fonction handleFadeIn après le rendu initial
     }, []);
     return(
-        <>
+        <section className="scroll-mt-16" id="Accueil">
             {/*navbar*/}
             <div>
                 <div className="h-16 flex flex-row justify-between fixed top-0 z-20">
@@ -23,9 +23,11 @@ export default function HomeComponent(){
                     <img src={logo} className="float-left px-12 z-10" alt="logo restaurant"/>
                     <ul className="font-semibold flex flex-row text-white-1050 z-10">
                         {tabs.map((tab) => (
-                            <li key={tab} className="h-full w-32 flex text-xl items-center justify-center hover:text-orange-1050">
-                                <h1 className="hover:cursor-pointer"> {tab} </h1>
-                            </li>
+                            <nav key={tab}>
+                                <li className="h-full w-32 flex text-xl items-center justify-center hover:text-orange-1050">
+                                    <a href={`#${tab}`} className="hover:cursor-pointer"> {tab} </a>
+                                </li>
+                            </nav>
                         ))}
                     </ul>
                 </div>
@@ -45,6 +47,6 @@ export default function HomeComponent(){
                     <h2 className="mt-2 text-white-1050 text-left text-2xl font-bold">Tradition culinaire chinoise, simplement délicieuse. </h2>
                 </div>
             </div>
-        </>
+        </section>
     )
 }
