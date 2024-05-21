@@ -73,6 +73,7 @@ export default function HomeComponent(){
                 )}
             </div>
 
+                {/*content*/}
             <div className="h-screen flex flex-col justify-center relative" style={{
                 background: `url(${restaurantImage})`,
                 backgroundSize: "cover",
