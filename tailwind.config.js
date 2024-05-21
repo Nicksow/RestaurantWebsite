@@ -6,6 +6,18 @@ export default {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        mermaid: ["Mermaid", "sans-serif"],
+      },
+      animation: {
+        'fade-in': 'fadeIn 2s ease-in-out',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: 0 },
+          '100%': { opacity: 1 },
+        },
+      },
       borderBottom: {
         "1": "1px",
       },
@@ -18,6 +30,10 @@ export default {
         "400": "400px",
         "500": "500px",
         "600": "600px",
+        "700": "700px",
+        "800": "800px",
+        "900": "900px",
+        "1000": "1000px",
       },
       maxWidth: {
         "400": "400px",
@@ -32,10 +48,14 @@ export default {
           "750":"#565656",
           "850":"#22333b",
           "1050":"#403D39",
-          "1150":"#252422"
+          "1150":"#1a1814",
+          "2000":"#0c0b09"
+        },
+        brown:{
+
         },
         orange:{
-          "1050":"#EB5E28"
+          "1050":"#cda45e"
         },
         white:{
           "1000":"#CCC5B9",

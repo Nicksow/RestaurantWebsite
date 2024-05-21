@@ -1,27 +1,40 @@
 import logo from "../Files/logo-restau.png";
 import restaurantImage from "../Files/restaurantImage.jpg";
-import "../style.css";
 import {useEffect, useState} from "react";
+import { useInView } from 'react-intersection-observer';
+import { Bars3Icon, XMarkIcon ,PhoneIcon } from '@heroicons/react/24/outline';
 
 export default function HomeComponent(){
-    const tabs = ["Accueil", "A propos", "Menu", "Gallerie", "Contact"];
-    const [fadeIn, setFadeIn] = useState(false);
+    const phoneNumber ="+32 069 58 14 88";
+    const tabs = ["Accueil", "A propos", "Menu", "Contact", "Gallerie"];
+    const [fadeIn, setFadeIn] = useState(true);
+    const [isOpen, setIsOpen] = useState(false);
+    const { ref, inView } = useInView({
+        triggerOnce: true, // déclenche l'animation une seule fois
+        threshold: 0.1, // déclenche quand 10% de l'élément est visible
+    });
 
-    // Fonction pour activer l'animation de fondu
-    const handleFadeIn = () => {
-        setFadeIn(true);
-    };
     useEffect(() => {
-        handleFadeIn(); // Appeler la fonction handleFadeIn après le rendu initial
-    }, []);
+        if (inView) {
+            setFadeIn(true);
+        }
+    }, [inView]);
     return(
-        <section className="scroll-mt-16" id="Accueil">
+        <section id="Accueil">
             {/*navbar*/}
             <div>
-                <div className="h-16 flex flex-row justify-between fixed top-0 z-20">
-                    <div className="absolute inset-0 bg-black opacity-75 border-b-2 border-gray-700"></div>
-                    <img src={logo} className="float-left px-12 z-10" alt="logo restaurant"/>
-                    <ul className="font-semibold flex flex-row text-white-1050 z-10">
+                <div
+                    className="h-16 flex flex-row justify-between fixed top-0 w-full z-20 bg-black bg-opacity-75 border-b-2 border-gray-700">
+                    <a href="/" className="w-16 ml-8 lg:ml-16">
+                        <img src={logo} className=" z-10" alt="logo restaurant"/>
+                    </a>
+                    <div className="lg:hidden flex items-center px-4 z-10 flex-1 justify-end mr-8">
+                        <button onClick={() => setIsOpen(!isOpen)} className="text-white focus:outline-none">
+                            {isOpen ? <XMarkIcon className="w-6 h-6" color="white"/> :
+                                <Bars3Icon className="w-6 h-6" color="white"/>}
+                        </button>
+                    </div>
+                    <ul className="hidden lg:flex font-semibold flex-row text-white-1050 z-10 lg:flex-1 lg:justify-end">
                         {tabs.map((tab) => (
                             <nav key={tab}>
                                 <li className="h-full w-32 flex text-xl items-center justify-center hover:text-orange-1050">
@@ -30,7 +43,34 @@ export default function HomeComponent(){
                             </nav>
                         ))}
                     </ul>
+
+                    <a href={`tel:${phoneNumber}`}
+                       className="lg:flex flex-row text-white-1050 bg-orange-1050 m-3 p-1 rounded-3xl hidden mr-16 no-underline">
+                        <PhoneIcon color="white" className="w-6 mr-2 ml-4"/>
+                        <h1 className="mr-4 text-lg font-medium">Nous contacter</h1>
+                    </a>
                 </div>
+
+                {isOpen && (
+                    <div className="lg:hidden fixed top-16 left-0 w-full bg-black bg-opacity-75 z-20">
+                        <ul className="flex flex-col items-center">
+                            {tabs.map((tab) => (
+                                <nav key={tab}>
+                                    <li className="w-full text-center py-2 border-b border-gray-700 mb-2">
+                                        <a href={`#${tab}`} className="text-white-1050 text-xl hover:text-orange-1050"
+                                           onClick={() => setIsOpen(false)}>
+                                            {tab}
+                                        </a>
+                                    </li>
+                                </nav>
+                            ))}
+                        </ul>
+                        <a href={`tel:${phoneNumber}`} className="flex flex-row text-white-1050 bg-orange-1050 my-4 w-56 p-1 rounded-3xl m-auto">
+                            <PhoneIcon color="white" className="w-6 mr-2 ml-4"/>
+                            <h1 className="mr-4 text-lg font-medium ">Nous contacter</h1>
+                        </a>
+                    </div>
+                )}
             </div>
 
             {/*background*/}
@@ -40,11 +80,12 @@ export default function HomeComponent(){
                 backgroundPosition: "center",
             }}>
                 <div className="absolute inset-0 bg-black opacity-50"></div>
-                <div className={`ml-8 z-10 ${fadeIn ? 'fade-in' : ''}`} onAnimationEnd={() => setFadeIn(false)}>
-                    <h1 className="text-white-1050 text-left text-6xl font-bold">Bienvenue au
+                <div ref={ref} className={`ml-8 z-10 ${fadeIn ? 'animate-fade-in' : ''}`}>
+                    <h1 className="text-white-1050 text-left text-4xl sm:text-6xl font-bold">Bienvenue au
                         <span className="text-orange-1050"> Shanghai </span>
                     </h1>
-                    <h2 className="mt-2 text-white-1050 text-left text-2xl font-bold">Tradition culinaire chinoise, simplement délicieuse. </h2>
+                    <h2 className="mt-2 text-white-1050 text-left text-xl sm:text-2xl font-bold">Tradition culinaire chinoise,
+                        simplement délicieuse.</h2>
                 </div>
             </div>
         </section>

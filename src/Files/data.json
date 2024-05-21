@@ -29,5 +29,570 @@
       "hour": "12:00 - 14:00, 18:30 - 21:00"
     }
 
-  ]
+  ],
+  "TakeAwayMenu": {
+    "Soups": [
+      {
+        "number": "3.",
+        "name": "Potage vinaigré piquant",
+        "price": "5,00"
+      },
+      {
+        "number": "4.",
+        "name": "Crème de nid d'hirondelle",
+        "price": "5,00"
+      },
+      {
+        "number": "6.",
+        "name": "Potage aux raviolis chinois",
+        "price": "7,00"
+      }
+    ],
+    "Starter": [
+      {
+        "number": "10.",
+        "name": "Croquette de soja au poulet",
+        "price": "5,00"
+      },
+      {
+        "number": "11.",
+        "name": "Croquettes vietnamiennes (nems)",
+        "price": "8,00"
+      },
+      {
+        "number": "12.",
+        "name": "Hors d'oeuvre varié (croquettes de soja au poulet et brochette de poulet)",
+        "price": "7,50"
+      },
+      {
+        "number": "15.",
+        "name": "Brochettes de poulet",
+        "price": "7,00"
+      },
+      {
+        "number": "18.",
+        "name": "Cuisses de grenouilles à l'ail",
+        "price": "11,00"
+      },
+      {
+        "number": "19.",
+        "name": "Scampis à l'ail (7 pièces)",
+        "price": "13,00"
+      },
+      {
+        "number": "21.",
+        "name": "Scampis frits en beignets",
+        "price": "9,00"
+      },
+      {
+        "number": "23.",
+        "name": "Jiao Zi (raviolis chinois au porc poêlés)",
+        "price": "8,50"
+      },
+      {
+        "number": "25.",
+        "name": "Assortiment de 5 variétés",
+        "price": "10,00"
+      },
+      {
+        "number": "26.",
+        "name": "Dim sum 6 variétés cuits à la vapeur",
+        "price": "10,00"
+      },
+      {
+        "number": "27.",
+        "name": "Noix de St-Jacques à l'ail cuites à la vapeur",
+        "price": "6,50"
+      }
+    ],
+    "MainShellFish": [
+      {
+        "number": "31.",
+        "name": "Beignets de scampis à la sauce aigre-douce",
+        "price": "17,50"
+      },
+      {
+        "number": "32.",
+        "name": "Scampis Tie Ban aux légumes variés",
+        "price": "18,50"
+      },
+      {
+        "number": "33.",
+        "name": "Scampis sautés à la sauce curry douce",
+        "price": "17,50"
+      },
+      {
+        "number": "34.",
+        "name": "Scampis sautés à la sauce basilic piquante",
+        "price": "17,50"
+      },
+      {
+        "number": "35.",
+        "name": "Scampis Tie Ban sauce légèrement tomatée et oignons",
+        "price": "20,00"
+      },
+      {
+        "number": "36.",
+        "name": "Scampis sautés au poivre et sel",
+        "price": "20,00"
+      },
+      {
+        "number": "38.",
+        "name": "Gambas Tie Ban flambées à l'alcool de rose",
+        "price": "19,50"
+      },
+      {
+        "number": "39.",
+        "name": "Scampis sautés sauce Thaï (piquant)",
+        "price": "18,50"
+      },
+      {
+        "number": "40.",
+        "name": "Noix de St-Jacques aux asperges",
+        "price": "21,00"
+      },
+      {
+        "number": "44.",
+        "name": "Cuisses de grenouilles sautées au poivre et sel",
+        "price": "18,00"
+      }
+    ],
+    "MainPoultry": [
+      {
+        "number": "50.",
+        "name": "Blanc de poulet sauce curry douce et lait de coco",
+        "price": "14,00"
+      },
+      {
+        "number": "51.",
+        "name": "Blanc de poulet aux ananas frais",
+        "price": "15,00"
+      },
+      {
+        "number": "52.",
+        "name": "Blanc de poulet sauce Thaï (piquant)",
+        "price": "16,00"
+      },
+      {
+        "number": "53.",
+        "name": "Dés de poulet en beignetsauce aigre-douce",
+        "price": "14,00"
+      },
+      {
+        "number": "56.",
+        "name": "Canard laqué de Pékin avec petites crêpes",
+        "price": "18,50"
+      },
+      {
+        "number": "57.",
+        "name": "Canard à l'orange",
+        "price": "18,00"
+      },
+      {
+        "number": "59.",
+        "name": "Canard Tie Ban aux champignons chinois et bambous",
+        "price": "18,50"
+      }
+    ],
+    "MainMeat": [
+      {
+        "number": "60.",
+        "name": "Pelé Royal de boeuf aux légumes",
+        "price": "16,00"
+      },
+      {
+        "number": "61.",
+        "name": "Pelé Royal de boeuf sauce Thaï (piquant)",
+        "price": "17,50"
+      },
+      {
+        "number": "62.",
+        "name": "Pelé Royal de boeuf Tie Ban sauce poivre noir",
+        "price": "16,00"
+      },
+      {
+        "number": "63.",
+        "name": "Pelé Royal de boeuf aux oignons",
+        "price": "16,00"
+      },
+      {
+        "number": "65.",
+        "name": "Carré de porc rôti à la sauce caraméliée",
+        "price": "15,00"
+      },
+      {
+        "number": "66.",
+        "name": "Plat Mandarin 8 délices (piquant)",
+        "price": "15,50"
+      },
+      {
+        "number": "67.",
+        "name": "Cassolette aux 8 délices",
+        "price": "18,50"
+      }
+    ],
+    "MainRiceAndNoodle": [
+      {
+        "number": "73.",
+        "name": "Riz sauté nature",
+        "price": "8,50"
+      },
+      {
+        "number": "74.",
+        "name": "Riz sauté au poulet",
+        "price": "13,00"
+      },
+      {
+        "number": "75.",
+        "name": "Riz sauté aux scampis",
+        "price": "15,00"
+      },
+      {
+        "number": "76.",
+        "name": "Riz sauté aux 3 délices",
+        "price": "15,00"
+      },
+      {
+        "number": "77.",
+        "name": "Nouilles sautées natures",
+        "price": "9,00"
+      },
+      {
+        "number": "78.",
+        "name": "Nouilles sautées au boeuf",
+        "price": "14,00"
+      },
+      {
+        "number": "79.",
+        "name": "Nouilles sautées au poulet",
+        "price": "13,00"
+      },
+      {
+        "number": "80.",
+        "name": "Nouilles sautées aux scampis",
+        "price": "15,00"
+      },
+      {
+        "number": "81.",
+        "name": "Nouilles sautées aux 3 délices",
+        "price": "15,00"
+      }
+    ],
+    "Extra": [
+      {
+        "name": "Riz sauté",
+        "price": "2,50"
+      },
+      {
+        "name": "Nouilles sautées",
+        "price": "3,50"
+      }
+    ]
+  },
+  "OnSiteMenu": {
+    "Soups": [
+      {
+        "number": "3.",
+        "name": "Potage vinaigré piquant",
+        "price": "5,00"
+      },
+      {
+        "number": "4.",
+        "name": "Crème de nid d'hirondelle",
+        "price": "5,00"
+      },
+      {
+        "number": "6.",
+        "name": "Potage aux raviolis chinois",
+        "price": "7,00"
+      },
+      {
+        "number": "7.",
+        "name": "Soupe Thaï (Tom Yam Kung)",
+        "price": "9,00"
+      }
+    ],
+    "Starter": [
+      {
+        "number": "10.",
+        "name": "Croquette de soja au poulet",
+        "price": "5,00"
+      },
+      {
+        "number": "11.",
+        "name": "Croquettes vietnamiennes (nems)",
+        "price": "8,00"
+      },
+      {
+        "number": "12.",
+        "name": "Hors d'oeuvre varié (croquettes de soja au poulet et brochette de poulet)",
+        "price": "7,50"
+      },
+      {
+        "number": "14.",
+        "name": "Brochettes de porc",
+        "price": "7,00"
+      },
+      {
+        "number": "15.",
+        "name": "Brochettes de poulet",
+        "price": "7,00"
+      },
+      {
+        "number": "18.",
+        "name": "Cuisses de grenouilles à l'ail",
+        "price": "11,00"
+      },
+      {
+        "number": "19.",
+        "name": "Scampis à l'ail (7 pièces)",
+        "price": "13,00"
+      },
+      {
+        "number": "21.",
+        "name": "Scampis frits en beignets",
+        "price": "9,00"
+      },
+      {
+        "number": "23.",
+        "name": "Jiao Zi (raviolis chinois au porc poêlés)",
+        "price": "8,50"
+      },
+      {
+        "number": "25.",
+        "name": "Assortiment de 5 variétés",
+        "price": "10,00"
+      },
+      {
+        "number": "26.",
+        "name": "Dim sum 6 variétés cuits à la vapeur",
+        "price": "10,00"
+      },
+      {
+        "number": "27.",
+        "name": "Noix de St-Jacques à l'ail cuites à la vapeur",
+        "price": "6,50"
+      }
+    ],
+    "MainShellFish": [
+      {
+        "number": "31.",
+        "name": "Beignets de scampis à la sauce aigre-douce",
+        "price": "17,50"
+      },
+      {
+        "number": "32.",
+        "name": "Scampis Tie Ban aux légumes variés",
+        "price": "18,50"
+      },
+      {
+        "number": "33.",
+        "name": "Scampis sautés à la sauce curry douce",
+        "price": "17,50"
+      },
+      {
+        "number": "34.",
+        "name": "Scampis sautés à la sauce basilic piquante",
+        "price": "17,50"
+      },
+      {
+        "number": "35.",
+        "name": "Scampis Tie Ban sauce légèrement tomatée et oignons",
+        "price": "20,00"
+      },
+      {
+        "number": "36.",
+        "name": "Scampis sautés au poivre et sel",
+        "price": "20,00"
+      },
+      {
+        "number": "38.",
+        "name": "Gambas Tie Ban flambées à l'alcool de rose",
+        "price": "19,50"
+      },
+      {
+        "number": "39.",
+        "name": "Scampis sautés sauce Thaï (piquant)",
+        "price": "18,50"
+      },
+      {
+        "number": "40.",
+        "name": "Noix de St-Jacques aux asperges",
+        "price": "21,00"
+      },
+      {
+        "number": "44.",
+        "name": "Cuisses de grenouilles sautées au poivre et sel",
+        "price": "18,00"
+      }
+    ],
+    "MainPoultry": [
+      {
+        "number": "50.",
+        "name": "Blanc de poulet sauce curry douce et lait de coco",
+        "price": "14,00"
+      },
+      {
+        "number": "51.",
+        "name": "Blanc de poulet aux ananas frais",
+        "price": "15,00"
+      },
+      {
+        "number": "52.",
+        "name": "Blanc de poulet sauce Thaï (piquant)",
+        "price": "16,00"
+      },
+      {
+        "number": "53.",
+        "name": "Dés de poulet en beignetsauce aigre-douce",
+        "price": "14,00"
+      },
+      {
+        "number": "56.",
+        "name": "Canard laqué de Pékin avec petites crêpes",
+        "price": "18,50"
+      },
+      {
+        "number": "57.",
+        "name": "Canard à l'orange",
+        "price": "18,00"
+      },
+      {
+        "number": "59.",
+        "name": "Canard Tie Ban aux champignons chinois et bambous",
+        "price": "18,50"
+      }
+    ],
+    "MainMeat": [
+      {
+        "number": "60.",
+        "name": "Pelé Royal de boeuf aux légumes",
+        "price": "16,00"
+      },
+      {
+        "number": "61.",
+        "name": "Pelé Royal de boeuf sauce Thaï (piquant)",
+        "price": "17,50"
+      },
+      {
+        "number": "62.",
+        "name": "Pelé Royal de boeuf Tie Ban sauce poivre noir",
+        "price": "16,00"
+      },
+      {
+        "number": "63.",
+        "name": "Pelé Royal de boeuf aux oignons",
+        "price": "16,00"
+      },
+      {
+        "number": "65.",
+        "name": "Carré de porc rôti à la sauce caraméliée",
+        "price": "15,00"
+      },
+      {
+        "number": "66.",
+        "name": "Plat Mandarin 8 délices (piquant)",
+        "price": "15,50"
+      },
+      {
+        "number": "67.",
+        "name": "Cassolette aux 8 délices",
+        "price": "18,50"
+      }
+    ],
+    "MainRiceAndNoodle": [
+      {
+        "number": "73.",
+        "name": "Riz sauté nature",
+        "price": "8,50"
+      },
+      {
+        "number": "74.",
+        "name": "Riz sauté au poulet",
+        "price": "13,00"
+      },
+      {
+        "number": "75.",
+        "name": "Riz sauté aux scampis",
+        "price": "15,00"
+      },
+      {
+        "number": "76.",
+        "name": "Riz sauté aux 3 délices",
+        "price": "15,00"
+      },
+      {
+        "number": "77.",
+        "name": "Nouilles sautées natures",
+        "price": "9,00"
+      },
+      {
+        "number": "78.",
+        "name": "Nouilles sautées au boeuf",
+        "price": "14,00"
+      },
+      {
+        "number": "79.",
+        "name": "Nouilles sautées au poulet",
+        "price": "13,00"
+      },
+      {
+        "number": "80.",
+        "name": "Nouilles sautées aux scampis",
+        "price": "15,00"
+      },
+      {
+        "number": "81.",
+        "name": "Nouilles sautées aux 3 délices",
+        "price": "15,00"
+      }
+    ],
+    "Extra": [
+      {
+        "name": "Riz sauté",
+        "price": "2,50"
+      },
+      {
+        "name": "Nouilles sautées",
+        "price": "3,50"
+      }
+    ],
+    "Menu21": {
+      "price": "21,00",
+      "Potage": "Crème de nid d'hirondelle",
+      "Starter": "Croquettes vietnamiennes (nems)",
+      "Main": [
+        "Pelé Royal de boeuf aux légumes",
+        "Blanc de poulet sauce curry douce et lait de coco",
+        "Caré de porc rôti à la sauce caramélisée",
+        "Beignets de scampis à la sauce aigre-douce"
+      ],
+      "Dessert": "Dame blanche - café - thé"
+    },
+    "Menu30": {
+      "price": "30,00",
+      "NoPotage": "26,00€",
+      "NoPotageAndStarter": "20,50€",
+      "Potage": "Potage aux raviolis chinois",
+      "Starter": [
+        "Dim sum 6 variétés cuits à la vapeur",
+        "Assortiment de 5 variétés"
+      ],
+      "Main": [
+        "Table de riz composée des 4 plats suivant:",
+        "Canard à l'orange",
+        "Pelé Royal de boeuf au gingembre",
+        "Blanc de poulet sauce Thaï",
+        "Scampis sautés parfumés au basilic (piquant)"
+      ],
+      "Dessert": "Glace - café - thé"
+    },
+    "Menu35": {
+      "price": "35,00",
+      "Starter": "Dim sum cuits à la vapeur",
+      "Main": "Fondu chinoise composée de 10 assortiments différents (viandes, crustacés, légumes)",
+      "Note": "A réserver minimum 2h à l'avance.",
+      "Dessert": "Glace - café - thé"
+    }
+  }
 }
