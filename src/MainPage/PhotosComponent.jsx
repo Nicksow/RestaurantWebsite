@@ -10,7 +10,7 @@ import restaurantImage4 from "../Files/restaurantImage4.jpg";
 export default function PhotosComponent() {
     return(
         <>
-            <section className="p-6 sm:p-12 h-fit bg-gray-1150 scroll-mt-16" id="Galleri">
+            <section className="p-6 sm:p-12 h-fit bg-gray-1150 scroll-mt-16" id="Gallerie">
                 <div className="ml-6 sm:ml-12 mb-8">
                     <div className="mb-2 flex items-center space-x-4">
                         <h1 className="text-sm font-semibold text-gray-400">PHOTOS</h1>
