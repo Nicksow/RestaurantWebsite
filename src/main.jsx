@@ -1,5 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
+import './index.css'
 import MainPage from "./MainPage/MainPage.jsx";
 import TakeawayMenuPage from "./MenuPage/TakeawayMenuPage.jsx";
 import OnSiteMenuPage from "./MenuPage/OnSiteMenuPage.jsx";

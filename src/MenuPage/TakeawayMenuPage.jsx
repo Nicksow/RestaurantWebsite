@@ -21,7 +21,7 @@ export default function TakeawayMenuPage(){
                 <a href={`tel:${phoneNumber}`}
                    className="flex flex-row text-white-1050 bg-orange-1050 m-3 p-1 rounded-3xl mr-4 sm:mr-16 no-underline">
                     <PhoneIcon color="white" className="w-6 mr-2 ml-4"/>
-                    <h1 className="mr-4 text-lg font-medium">Nous contacter</h1>
+                    <h1 className="mr-4 text-lg font-medium">Commander</h1>
                 </a>
             </div>
             <div className="bg-gray-2000 text-orange-1050 h-fit px-6 sm:px-20 lg:px-28 pt-32 pb-20">
