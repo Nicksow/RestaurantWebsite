@@ -34,7 +34,6 @@ export default function TakeawayMenuPage(){
                 </div>
                 <ResponsiveMasonry columnsCountBreakPoints={{1400: 3, 1000: 2, 100: 1}}>
                     <Masonry>
-                        {/* Potage */}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-20"></div>
@@ -53,7 +52,6 @@ export default function TakeawayMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Entrées */}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-20"></div>
@@ -72,7 +70,6 @@ export default function TakeawayMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Plats de crustacés*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -91,7 +88,6 @@ export default function TakeawayMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Plats de volaille*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -110,7 +106,6 @@ export default function TakeawayMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Plats de viande*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -129,7 +124,6 @@ export default function TakeawayMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Plats de riz et nouilles*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -149,7 +143,6 @@ export default function TakeawayMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Suppléments*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -173,7 +166,7 @@ export default function TakeawayMenuPage(){
                     </Masonry>
                 </ResponsiveMasonry>
             </div>
-            <div className="p-6 sm:p-12 h-900 lg:h-700 bg-gray-1150 scroll-mt-16">
+            <div className="p-6 sm:p-12 h-1000 lg:h-700 bg-gray-1150 scroll-mt-16">
                 <div className="ml-6 sm:ml-12">
                     <div className="mb-2 flex items-center space-x-4">
                         <h1 className="text-sm font-semibold text-gray-400">CONTACT</h1>

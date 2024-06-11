@@ -96,7 +96,7 @@
       },
       {
         "number": "26.",
-        "name": "Dim sum 6 variétés cuits à la vapeur",
+        "name": "Dim Sum 6 variétés cuits à la vapeur",
         "price": "10,00"
       },
       {
@@ -365,7 +365,7 @@
       },
       {
         "number": "26.",
-        "name": "Dim sum 6 variétés cuits à la vapeur",
+        "name": "Dim Sum 6 variétés cuits à la vapeur",
         "price": "10,00"
       },
       {
@@ -562,10 +562,11 @@
       "Potage": "Crème de nid d'hirondelle",
       "Starter": "Croquettes vietnamiennes (nems)",
       "Main": [
-        "Pelé Royal de boeuf aux légumes",
-        "Blanc de poulet sauce curry douce et lait de coco",
-        "Caré de porc rôti à la sauce caramélisée",
-        "Beignets de scampis à la sauce aigre-douce"
+        "Plat au choix :",
+        "- Pelé Royal de boeuf aux légumes",
+        "- Blanc de poulet sauce curry douce et lait de coco",
+        "- Caré de porc rôti à la sauce caramélisée",
+        "- Beignets de scampis à la sauce aigre-douce"
       ],
       "Dessert": "Dame blanche - café - thé"
     },
@@ -576,6 +577,7 @@
       "Potage": "Potage aux raviolis chinois",
       "Starter": [
         "Dim sum 6 variétés cuits à la vapeur",
+        "ou",
         "Assortiment de 5 variétés"
       ],
       "Main": [
@@ -591,8 +593,7 @@
       "price": "35,00",
       "Starter": "Dim sum cuits à la vapeur",
       "Main": "Fondu chinoise composée de 10 assortiments différents (viandes, crustacés, légumes)",
-      "Note": "A réserver minimum 2h à l'avance.",
-      "Dessert": "Glace - café - thé"
+      "Note": "A réserver minimum 1 jour à l'avance."
     }
   }
 }

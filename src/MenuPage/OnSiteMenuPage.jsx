@@ -34,7 +34,6 @@ export default function OnSiteMenuPage(){
                 </div>
                 <ResponsiveMasonry columnsCountBreakPoints={{1400: 3, 1000: 2, 100: 1}}>
                     <Masonry>
-                        {/* Potage */}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-20"></div>
@@ -53,7 +52,6 @@ export default function OnSiteMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Entrées */}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-20"></div>
@@ -72,7 +70,6 @@ export default function OnSiteMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Plats de crustacés*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -91,7 +88,6 @@ export default function OnSiteMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Plats de volaille*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -110,7 +106,6 @@ export default function OnSiteMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Plats de viande*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -129,7 +124,6 @@ export default function OnSiteMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Plats de riz et nouilles*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -149,7 +143,6 @@ export default function OnSiteMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Suppléments*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-10"></div>
@@ -170,31 +163,6 @@ export default function OnSiteMenuPage(){
                                 })}
                             </ul>
                         </div>
-                        {/* Menu 21€*/}
-                        <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
-                            <div className="flex items-center space-x-4 justify-center mb-4">
-                                <div className="border-t border-gray-400 w-16"></div>
-                                <h1 className="text-center font-mermaid text-2xl items-center">Menu 21€</h1>
-                                <div className="border-t border-gray-400 w-16"></div>
-                            </div>
-                            <ul>
-                                <li key={data.OnSiteMenu.Menu21.price} className="text-white-1050 flex flex-col mb-2 text-center">
-                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Potage</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Potage}</h1>
-                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Starter}</h1>
-                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Plats</h1>
-                                    {data.OnSiteMenu.Menu21.Main.map((dish) => {
-                                        return(
-                                            <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
-                                        )
-                                    })}
-                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Dessert</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Dessert}</h1>
-                                </li>
-                            </ul>
-                        </div>
-                        {/* Menu 30€*/}
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-12"></div>
@@ -205,18 +173,23 @@ export default function OnSiteMenuPage(){
                                 <div className="border-t border-gray-400 w-12"></div>
                             </div>
                             <ul>
-                                <li key={data.OnSiteMenu.Menu30.price} className="text-white-1050 flex flex-col mb-2 text-center">
+                                <li key={data.OnSiteMenu.Menu30.price}
+                                    className="text-white-1050 flex flex-col mb-2 text-center">
+                                    <h1 className="flex-1 mb-2 text-xl font-bold">Sans potage
+                                        : {data.OnSiteMenu.Menu30.NoPotage}</h1>
+                                    <h1 className="flex-1 mb-2 text-xl font-bold">Juste la table de riz
+                                        : {data.OnSiteMenu.Menu30.NoPotageAndStarter}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Potage</h1>
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu30.Potage}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
                                     {data.OnSiteMenu.Menu30.Starter.map((dish) => {
-                                        return(
+                                        return (
                                             <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
                                         )
                                     })}
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Plats</h1>
                                     {data.OnSiteMenu.Menu30.Main.map((dish) => {
-                                        return(
+                                        return (
                                             <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
                                         )
                                     })}
@@ -225,32 +198,55 @@ export default function OnSiteMenuPage(){
                                 </li>
                             </ul>
                         </div>
-                        {/* Menu 35€*/}
+                        <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
+                            <div className="flex items-center space-x-4 justify-center mb-4">
+                                <div className="border-t border-gray-400 w-16"></div>
+                                <h1 className="text-center font-mermaid text-2xl items-center">Menu 21€</h1>
+                                <div className="border-t border-gray-400 w-16"></div>
+                            </div>
+                            <ul>
+                                <li key={data.OnSiteMenu.Menu21.price}
+                                    className="text-white-1050 flex flex-col mb-2 text-center">
+                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Potage</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Potage}</h1>
+                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Starter}</h1>
+                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Plats</h1>
+                                    {data.OnSiteMenu.Menu21.Main.map((dish) => {
+                                        return (
+                                            <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
+                                        )
+                                    })}
+                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Dessert</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Dessert}</h1>
+                                </li>
+                            </ul>
+                        </div>
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-6"></div>
                                 <div className="flex flex-col">
                                     <h1 className="text-center font-mermaid text-2xl items-center">Fondue Chinoise </h1>
-                                    <h1 className="text-center font-mermaid text-2xl items-center">35€/pers - min 2 pers</h1>
+                                    <h1 className="text-center font-mermaid text-2xl items-center">35€/pers - min 2
+                                        pers</h1>
                                 </div>
                                 <div className="border-t border-gray-400 w-6"></div>
                             </div>
                             <ul>
                                 <li key={data.OnSiteMenu.Menu35.price}
                                     className="text-white-1050 flex flex-col mb-2 text-center">
+                                    <h1 className="flex-1 mb-2 text-xl font-bold">{data.OnSiteMenu.Menu35.Note}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu35.Starter}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Plats</h1>
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu35.Main}</h1>
-                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Dessert</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu35.Dessert}</h1>
                                 </li>
                             </ul>
                         </div>
                     </Masonry>
                 </ResponsiveMasonry>
             </div>
-            <div className="p-6 sm:p-12 h-900 lg:h-700 bg-gray-1150 scroll-mt-16">
+            <div className="p-6 sm:p-12 h-1000 lg:h-700 bg-gray-1150 scroll-mt-16">
                 <div className="ml-6 sm:ml-12">
                     <div className="mb-2 flex items-center space-x-4">
                         <h1 className="text-sm font-semibold text-gray-400">CONTACT</h1>

@@ -6,12 +6,12 @@ import { Bars3Icon, XMarkIcon ,PhoneIcon } from '@heroicons/react/24/outline';
 
 export default function HomeComponent(){
     const phoneNumber ="+32 069 58 14 88";
-    const tabs = ["Accueil", "A propos", "Menu", "Contact", "Gallerie"];
+    const tabs = ["Accueil", "A propos", "Menu","Gallerie", "Contact"];
     const [fadeIn, setFadeIn] = useState(true);
     const [isOpen, setIsOpen] = useState(false);
     const { ref, inView } = useInView({
-        triggerOnce: true, // déclenche l'animation une seule fois
-        threshold: 0.1, // déclenche quand 10% de l'élément est visible
+        triggerOnce: true,
+        threshold: 0.1,
     });
 
     useEffect(() => {
@@ -21,7 +21,6 @@ export default function HomeComponent(){
     }, [inView]);
     return(
         <section id="Accueil">
-            {/*navbar*/}
             <div>
                 <div
                     className="h-16 flex flex-row justify-between fixed top-0 w-full z-20 bg-black bg-opacity-75 border-b-2 border-gray-700">
@@ -72,8 +71,6 @@ export default function HomeComponent(){
                     </div>
                 )}
             </div>
-
-                {/*content*/}
             <div className="h-screen flex flex-col justify-center relative" style={{
                 background: `url(${restaurantImage})`,
                 backgroundSize: "cover",

@@ -5,7 +5,7 @@ export default function InformationComponent() {
     const phoneNumber ="+32 069 58 14 88";
     return(
         <>
-            <section className="p-6 sm:p-12 h-900 lg:h-700 bg-gray-2000 scroll-mt-16" id="Contact">
+            <section className="p-6 sm:p-12 h-1000 lg:h-700 bg-gray-2000 scroll-mt-16" id="Contact">
                 <div className="ml-6 sm:ml-12">
                     <div className="mb-2 flex items-center space-x-4">
                         <h1 className="text-sm font-semibold text-gray-400">CONTACT</h1>
@@ -18,7 +18,6 @@ export default function InformationComponent() {
                         <a href="https://www.facebook.com/p/Restaurant-Chinois-Shang-Hai-100054663884710/?locale=fr_FR" className="m-4">
                             <img src={facebookLogo} alt="FacebookLogo"/>
                         </a>
-
                         {/* eslint-disable-next-line react/no-unescaped-entities */}
                         <h1 className="text-2xl font-bold text-orange-1050 mb-8">Heures d'ouverture</h1>
                         {data.OpenHour.map((data) => {
