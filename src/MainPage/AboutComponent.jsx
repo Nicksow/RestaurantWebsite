@@ -11,8 +11,8 @@ export default function AboutComponent(){
                     <h1 className="mb-4"> À bientôt pour un voyage gustatif exquis !</h1>
                 </div>
                 <div
-                    className="m-4  md:w-400 md:h-400 lg:w-500 lg:h-500 flex-shrink-0 border-8 border-gray-1050 transition ease-in-out hover:-translate-y-1 hover:scale-105">
-                    <img className="h-full object-cover" src={restaurantImage4} alt="Image restaurant"/>
+                    className="m-4 md:w-400 md:h-400 lg:w-500 lg:h-500 flex-shrink-0 border-8 border-gray-1050 transition ease-in-out hover:-translate-y-1 hover:scale-105">
+                    <img className="h-full object-cover" src={restaurantImage4} alt="Image restaurant" style={{objectFit: 'cover'}}/>
                 </div>
 
             </div>

@@ -21,37 +21,37 @@ export default function PhotosComponent() {
                 <div className="flex flex-col lg:flex-row ">
                     <div className="flex flex-col flex-1 sm:flex-row">
                         <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat1} alt={"plat1"} className="h-full object-cover"/>
+                            <img src={plat1} alt={"plat1"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
                         </div>
                         <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat2} alt={"plat2"} className="h-full object-cover"/>
+                            <img src={plat2} alt={"plat2"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
                         </div>
 
                     </div>
                     <div className="flex flex-col flex-1 sm:flex-row">
                         <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat3} alt={"plat3"} className="h-full object-cover"/>
+                            <img src={plat3} alt={"plat3"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
                         </div>
                         <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat4} alt={"plat4"} className="h-full object-cover"/>
+                            <img src={plat4} alt={"plat4"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
                         </div>
                     </div>
                 </div>
                 <div className="flex flex-col lg:flex-row">
                     <div className="flex flex-col flex-1 sm:flex-row">
                         <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat5} alt={"plat5"} className="h-full object-cover"/>
+                            <img src={plat5} alt={"plat5"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
                         </div>
                         <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat6} alt={"plat6"} className="h-full object-cover"/>
+                            <img src={plat6} alt={"plat6"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
                         </div>
                     </div>
                     <div className="flex flex-col flex-1 sm:flex-row">
                         <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat7} alt={"plat7"} className="h-full object-cover"/>
+                            <img src={plat7} alt={"plat7"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
                         </div>
                         <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat8} alt={"plat8"} className="h-full object-cover"/>
+                            <img src={plat8} alt={"plat8"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
                         </div>
                     </div>
                 </div>
