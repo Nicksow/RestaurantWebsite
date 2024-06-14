@@ -16,7 +16,7 @@ export default function AboutComponent() {
                     </h1>
                 </div>
                 <div className="order-1 md:order-2 m-4 flex-shrink-0 border-8 border-gray-1050 transition ease-in-out hover:-translate-y-1 hover:scale-105">
-                    <img className="w-full h-full object-cover" src={restaurantImage4} alt="Image restaurant" />
+                    <img className="w-full h-full object-cover" src={restaurantImage4} alt="Image_restaurant_shanghai_froyennes" />
                 </div>
             </div>
         </section>
