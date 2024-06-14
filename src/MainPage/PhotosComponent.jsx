@@ -8,7 +8,7 @@ import plat7 from '../Files/plat_7.jpg';
 import plat8 from '../Files/plat_8.jpg';
 
 export default function PhotosComponent() {
-    return(
+    return (
         <>
             <section className="p-6 sm:p-12 h-fit bg-gray-1150 scroll-mt-16" id="Gallerie">
                 <div className="ml-6 sm:ml-12 mb-8">
@@ -18,45 +18,33 @@ export default function PhotosComponent() {
                     </div>
                     <h1 className="font-mermaid text-5xl text-orange-1050">Quelques photos du restaurant</h1>
                 </div>
-                <div className="flex flex-col lg:flex-row ">
-                    <div className="flex flex-col flex-1 sm:flex-row">
-                        <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat1} alt={"plat1"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
-                        </div>
-                        <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat2} alt={"plat2"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
-                        </div>
-
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div className="aspect-w-1 aspect-h-1">
+                        <img src={plat1} alt="plat1" className="w-full h-full object-cover"/>
                     </div>
-                    <div className="flex flex-col flex-1 sm:flex-row">
-                        <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat3} alt={"plat3"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
-                        </div>
-                        <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat4} alt={"plat4"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
-                        </div>
+                    <div className="aspect-w-1 aspect-h-1">
+                        <img src={plat2} alt="plat2" className="w-full h-full object-cover"/>
                     </div>
-                </div>
-                <div className="flex flex-col lg:flex-row">
-                    <div className="flex flex-col flex-1 sm:flex-row">
-                        <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat5} alt={"plat5"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
-                        </div>
-                        <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat6} alt={"plat6"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
-                        </div>
+                    <div className="aspect-w-1 aspect-h-1">
+                        <img src={plat3} alt="plat3" className="w-full h-full object-cover"/>
                     </div>
-                    <div className="flex flex-col flex-1 sm:flex-row">
-                        <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat7} alt={"plat7"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
-                        </div>
-                        <div className="h-auto flex-1 border-r-4 border-b-4 border-gray-750">
-                            <img src={plat8} alt={"plat8"} className="h-full object-cover" style={{objectFit: 'cover'}}/>
-                        </div>
+                    <div className="aspect-w-1 aspect-h-1">
+                        <img src={plat4} alt="plat4" className="w-full h-full object-cover"/>
+                    </div>
+                    <div className="aspect-w-1 aspect-h-1">
+                        <img src={plat5} alt="plat5" className="w-full h-full object-cover"/>
+                    </div>
+                    <div className="aspect-w-1 aspect-h-1">
+                        <img src={plat6} alt="plat6" className="w-full h-full object-cover"/>
+                    </div>
+                    <div className="aspect-w-1 aspect-h-1">
+                        <img src={plat7} alt="plat7" className="w-full h-full object-cover"/>
+                    </div>
+                    <div className="aspect-w-1 aspect-h-1">
+                        <img src={plat8} alt="plat8" className="w-full h-full object-cover"/>
                     </div>
                 </div>
-
             </section>
         </>
-    )
+    );
 }
