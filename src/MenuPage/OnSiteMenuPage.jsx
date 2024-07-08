@@ -187,7 +187,7 @@ export default function OnSiteMenuPage(){
                                             <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
                                         )
                                     })}
-                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Plats</h1>
+                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Plat</h1>
                                     {data.OnSiteMenu.Menu30.Main.map((dish) => {
                                         return (
                                             <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
@@ -211,7 +211,7 @@ export default function OnSiteMenuPage(){
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Potage}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Starter}</h1>
-                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Plats</h1>
+                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Plat</h1>
                                     {data.OnSiteMenu.Menu21.Main.map((dish) => {
                                         return (
                                             <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
@@ -238,7 +238,7 @@ export default function OnSiteMenuPage(){
                                     <h1 className="flex-1 mb-2 text-xl font-bold">{data.OnSiteMenu.Menu35.Note}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu35.Starter}</h1>
-                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Plats</h1>
+                                    <h1 className="flex-1 my-2 text-xl font-mermaid">Plat</h1>
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu35.Main}</h1>
                                 </li>
                             </ul>

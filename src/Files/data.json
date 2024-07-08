@@ -61,7 +61,7 @@
       },
       {
         "number": "12.",
-        "name": "Hors d'oeuvre varié (croquettes de soja au poulet et brochette de poulet)",
+        "name": "Hors d'oeuvre varié (croquette de soja au poulet et brochette de porc)",
         "price": "7,50"
       },
       {
@@ -101,7 +101,7 @@
       },
       {
         "number": "27.",
-        "name": "Noix de St-Jacques à l'ail cuites à la vapeur",
+        "name": "La noix de St-Jacques à l'ail cuite à la vapeur",
         "price": "6,50"
       }
     ],
@@ -148,7 +148,7 @@
       },
       {
         "number": "40.",
-        "name": "Noix de St-Jacques aux asperges",
+        "name": "Noix de St-Jacques aux légumes ou asperges (selon saison)",
         "price": "21,00"
       },
       {
@@ -175,7 +175,7 @@
       },
       {
         "number": "53.",
-        "name": "Dés de poulet en beignetsauce aigre-douce",
+        "name": "Dés de poulet en beignet sauce aigre-douce",
         "price": "14,00"
       },
       {
@@ -202,7 +202,7 @@
       },
       {
         "number": "61.",
-        "name": "Pelé Royal de boeuf sauce Thaï (piquant)",
+        "name": "Pelé Royal de boeuf sauce Thaï piquante",
         "price": "17,50"
       },
       {
@@ -325,7 +325,7 @@
       },
       {
         "number": "12.",
-        "name": "Hors d'oeuvre varié (croquettes de soja au poulet et brochette de poulet)",
+        "name": "Hors d'oeuvre varié (croquettes de soja au poulet et brochette de porc)",
         "price": "7,50"
       },
       {
@@ -370,7 +370,7 @@
       },
       {
         "number": "27.",
-        "name": "Noix de St-Jacques à l'ail cuites à la vapeur",
+        "name": "La noix de St-Jacques à l'ail cuite à la vapeur",
         "price": "6,50"
       }
     ],
@@ -417,7 +417,7 @@
       },
       {
         "number": "40.",
-        "name": "Noix de St-Jacques aux asperges",
+        "name": "Noix de St-Jacques aux légumes ou asperges (selon saison)",
         "price": "21,00"
       },
       {
@@ -444,7 +444,7 @@
       },
       {
         "number": "53.",
-        "name": "Dés de poulet en beignetsauce aigre-douce",
+        "name": "Dés de poulet en beignet sauce aigre-douce",
         "price": "14,00"
       },
       {
@@ -471,7 +471,7 @@
       },
       {
         "number": "61.",
-        "name": "Pelé Royal de boeuf sauce Thaï (piquant)",
+        "name": "Pelé Royal de boeuf sauce Thaï piquante",
         "price": "17,50"
       },
       {
@@ -576,7 +576,7 @@
       "NoPotageAndStarter": "20,50€",
       "Potage": "Potage aux raviolis chinois",
       "Starter": [
-        "Dim sum 6 variétés cuits à la vapeur",
+        "Dim Sum 6 variétés cuits à la vapeur",
         "ou",
         "Assortiment de 5 variétés"
       ],
@@ -591,7 +591,7 @@
     },
     "Menu35": {
       "price": "35,00",
-      "Starter": "Dim sum cuits à la vapeur",
+      "Starter": "Dim Sum cuits à la vapeur",
       "Main": "Fondu chinoise composée de 10 assortiments différents (viandes, crustacés, légumes)",
       "Note": "A réserver minimum 1 jour à l'avance."
     }
