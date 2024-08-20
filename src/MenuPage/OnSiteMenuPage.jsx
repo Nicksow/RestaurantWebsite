@@ -167,58 +167,58 @@ export default function OnSiteMenuPage(){
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-12"></div>
                                 <div className="flex flex-col">
-                                    <h1 className="text-center font-mermaid text-2xl items-center">Menu 30€/pers</h1>
+                                    <h1 className="text-center font-mermaid text-2xl items-center">Menu 34€/pers</h1>
                                     <h1 className="text-center font-mermaid text-2xl items-center">min 2 pers</h1>
                                 </div>
                                 <div className="border-t border-gray-400 w-12"></div>
                             </div>
                             <ul>
-                                <li key={data.OnSiteMenu.Menu30.price}
+                                <li key={data.OnSiteMenu.Menu34.price}
                                     className="text-white-1050 flex flex-col mb-2 text-center">
                                     <h1 className="flex-1 mb-2 text-xl font-bold">Sans potage
-                                        : {data.OnSiteMenu.Menu30.NoPotage}</h1>
+                                        : {data.OnSiteMenu.Menu34.NoPotage}</h1>
                                     <h1 className="flex-1 mb-2 text-xl font-bold">Juste la table de riz
-                                        : {data.OnSiteMenu.Menu30.NoPotageAndStarter}</h1>
+                                        : {data.OnSiteMenu.Menu34.NoPotageAndStarter}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Potage</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu30.Potage}</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu34.Potage}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
-                                    {data.OnSiteMenu.Menu30.Starter.map((dish) => {
+                                    {data.OnSiteMenu.Menu34.Starter.map((dish) => {
                                         return (
                                             <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
                                         )
                                     })}
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Plat</h1>
-                                    {data.OnSiteMenu.Menu30.Main.map((dish) => {
+                                    {data.OnSiteMenu.Menu34.Main.map((dish) => {
                                         return (
                                             <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
                                         )
                                     })}
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Dessert</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu30.Dessert}</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu34.Dessert}</h1>
                                 </li>
                             </ul>
                         </div>
                         <div className="w-full h-fit lg:w-400 bg-gray-1150 border-gray-750 border-4 p-4 mb-4 mx-auto">
                             <div className="flex items-center space-x-4 justify-center mb-4">
                                 <div className="border-t border-gray-400 w-16"></div>
-                                <h1 className="text-center font-mermaid text-2xl items-center">Menu 21€</h1>
+                                <h1 className="text-center font-mermaid text-2xl items-center">Menu 25€</h1>
                                 <div className="border-t border-gray-400 w-16"></div>
                             </div>
                             <ul>
-                                <li key={data.OnSiteMenu.Menu21.price}
+                                <li key={data.OnSiteMenu.Menu25.price}
                                     className="text-white-1050 flex flex-col mb-2 text-center">
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Potage</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Potage}</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu25.Potage}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Starter}</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu25.Starter}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Plat</h1>
-                                    {data.OnSiteMenu.Menu21.Main.map((dish) => {
+                                    {data.OnSiteMenu.Menu25.Main.map((dish) => {
                                         return (
                                             <h1 key={dish} className="flex-1 mb-2">{dish}</h1>
                                         )
                                     })}
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Dessert</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu21.Dessert}</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu25.Dessert}</h1>
                                 </li>
                             </ul>
                         </div>
@@ -227,19 +227,19 @@ export default function OnSiteMenuPage(){
                                 <div className="border-t border-gray-400 w-6"></div>
                                 <div className="flex flex-col">
                                     <h1 className="text-center font-mermaid text-2xl items-center">Fondue Chinoise </h1>
-                                    <h1 className="text-center font-mermaid text-2xl items-center">35€/pers - min 2
+                                    <h1 className="text-center font-mermaid text-2xl items-center">39€/pers - min 2
                                         pers</h1>
                                 </div>
                                 <div className="border-t border-gray-400 w-6"></div>
                             </div>
                             <ul>
-                                <li key={data.OnSiteMenu.Menu35.price}
+                                <li key={data.OnSiteMenu.Menu39.price}
                                     className="text-white-1050 flex flex-col mb-2 text-center">
-                                    <h1 className="flex-1 mb-2 text-xl font-bold">{data.OnSiteMenu.Menu35.Note}</h1>
+                                    <h1 className="flex-1 mb-2 text-xl font-bold">{data.OnSiteMenu.Menu39.Note}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Entrée</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu35.Starter}</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu39.Starter}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Plat</h1>
-                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu35.Main}</h1>
+                                    <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu39.Main}</h1>
                                 </li>
                             </ul>
                         </div>
