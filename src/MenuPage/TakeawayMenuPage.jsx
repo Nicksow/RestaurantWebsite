@@ -6,7 +6,7 @@ import data from '../Files/data.json';
 import facebookLogo from "../Files/facebook_logo.png";
 
 export default function TakeawayMenuPage(){
-    const phoneNumber ="+32 069 58 14 88";
+    const phoneNumber ="+32 69 58 14 88";
     const navigate = useNavigate()
     return(
         <>

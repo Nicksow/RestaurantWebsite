@@ -5,7 +5,7 @@ import { useInView } from 'react-intersection-observer';
 import { Bars3Icon, XMarkIcon ,PhoneIcon } from '@heroicons/react/24/outline';
 
 export default function HomeComponent(){
-    const phoneNumber ="+32 069 58 14 88";
+    const phoneNumber ="+32 69 58 14 88";
     const tabs = ["Accueil", "A propos", "Menu","Gallerie", "Contact"];
     const [fadeIn, setFadeIn] = useState(true);
     const [isOpen, setIsOpen] = useState(false);
