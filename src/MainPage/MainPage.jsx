@@ -3,6 +3,7 @@ import AboutComponent from "./AboutComponent.jsx";
 import MenuComponent from "./MenuComponent.jsx";
 import InformationComponent from "./InformationComponent.jsx";
 import PhotosComponent from "./PhotosComponent.jsx";
+import PopupComponent from "./PopupComponent.jsx";
 
 function MainPage() {
 
@@ -13,6 +14,7 @@ function MainPage() {
             <MenuComponent></MenuComponent>
             <PhotosComponent></PhotosComponent>
             <InformationComponent></InformationComponent>
+            <PopupComponent></PopupComponent>
         </>
     )
 }

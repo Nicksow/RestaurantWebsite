@@ -2,7 +2,7 @@ import data from '../Files/data.json';
 import facebookLogo from '../Files/facebook_logo.png';
 
 export default function InformationComponent() {
-    const phoneNumber ="+32 069 58 14 88";
+    const phoneNumber ="+32 69 58 14 88";
     return(
         <>
             <section className="p-6 sm:p-12 h-1000 lg:h-700 bg-gray-2000 scroll-mt-16" id="Contact">
@@ -36,7 +36,7 @@ export default function InformationComponent() {
                             <h1 className="text-xl text-white-1050">Chaussée de Lannoy 28, 7503 Tournai</h1>
                             <a href={`tel:${phoneNumber}`}
                                className="text-xl text-white-1050 border-b-2 hover:text-blue-500 hover:border-blue-600">+32
-                                069 58 14 88</a>
+                                69 58 14 88</a>
 
                         </div>
                         <div className="lg:relative flex-1">

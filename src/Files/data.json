@@ -558,7 +558,7 @@
       }
     ],
     "Menu25": {
-      "price": "21,00",
+      "price": "25,00",
       "Potage": "Crème de nid d'hirondelle",
       "Starter": "Croquettes vietnamiennes (nems)",
       "Main": [
@@ -571,7 +571,7 @@
       "Dessert": "Dame blanche - café - thé"
     },
     "Menu34": {
-      "price": "30,00",
+      "price": "34,00",
       "NoPotage": "29,00€",
       "NoPotageAndStarter": "23,50€",
       "Potage": "Potage aux raviolis chinois",
@@ -590,10 +590,25 @@
       "Dessert": "Glaces - café - thé"
     },
     "Menu39": {
-      "price": "35,00",
+      "price": "39,00",
       "Starter": "Dim Sum cuits à la vapeur",
       "Main": "Fondu chinoise composée de 10 assortiments différents (viandes, crustacés, légumes)",
       "Note": "A réserver minimum 1 jour à l'avance."
     }
+  },
+  "NewYearMenu": {
+    "pricePerPerson": "68,00",
+    "aperitif": "Coupe de champagne",
+    "firstCourse": {
+        "name": "Frisson d'Orient",
+        "description": "Foie gras & Rouleau de printemps"
+      },
+    "secondCourse": {
+        "name": "Rencontre en Asie",
+        "description": "Saint-Jacques dorées sur riz"
+      },
+    "thirdCourse": "Gambas truffe noir et tomate",
+    "fourthCourse": "Cube de boeuf double texture et riz sauté",
+    "dessert": "Délices du Nouvel An"  
   }
 }

@@ -240,6 +240,7 @@ export default function OnSiteMenuPage(){
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu39.Starter}</h1>
                                     <h1 className="flex-1 my-2 text-xl font-mermaid">Plat</h1>
                                     <h1 className="flex-1 mb-2">{data.OnSiteMenu.Menu39.Main}</h1>
+                                    <h1 className="flex-1 mb-2 text-xl font-bold">Veuillez réserver à l'avance</h1>
                                 </li>
                             </ul>
                         </div>

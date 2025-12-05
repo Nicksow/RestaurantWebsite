@@ -58,6 +58,7 @@ export default {
           "1050":"#cda45e"
         },
         white:{
+          DEFAULT: '#ffffff',
           "1000":"#CCC5B9",
           "1050":"#FFFCF2"
         }

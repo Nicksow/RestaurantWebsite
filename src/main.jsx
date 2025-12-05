@@ -4,6 +4,7 @@ import './index.css'
 import MainPage from "./MainPage/MainPage.jsx";
 import TakeawayMenuPage from "./MenuPage/TakeawayMenuPage.jsx";
 import OnSiteMenuPage from "./MenuPage/OnSiteMenuPage.jsx";
+import NewYearMenuPage from "./MenuPage/NewYearMenuPage.jsx";
 import {createBrowserRouter, RouterProvider} from "react-router-dom";
 
 const router= createBrowserRouter([
@@ -18,6 +19,10 @@ const router= createBrowserRouter([
     {
         path:"/Menu",
         element:<OnSiteMenuPage/>
+    },
+    {
+        path:"/MenuNouvelAn",
+        element:<NewYearMenuPage/>
     }
 ]);
 
