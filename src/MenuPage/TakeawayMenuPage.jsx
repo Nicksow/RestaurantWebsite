@@ -199,7 +199,7 @@ export default function TakeawayMenuPage(){
                             <h1 className="text-xl text-white-1050">Chaussée de Lannoy 28, 7503 Tournai</h1>
                             <a href={`tel:${phoneNumber}`}
                                className="text-xl text-white-1050 border-b-2 hover:text-blue-500 hover:border-blue-600">+32
-                                069 58 14 88</a>
+                                69 58 14 88</a>
 
                         </div>
                         <div className="lg:relative flex-1">
