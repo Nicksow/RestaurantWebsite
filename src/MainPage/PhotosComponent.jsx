@@ -7,44 +7,39 @@ import plat6 from '../Files/plat_6.jpg';
 import plat7 from '../Files/plat_7.jpg';
 import plat8 from '../Files/plat_8.jpg';
 
+const photos = [
+    { src: plat1, alt: "Canard à l'orange" },
+    { src: plat2, alt: "Fondue Chinoise" },
+    { src: plat3, alt: "Nems" },
+    { src: plat4, alt: "Riz sauté aux scampis" },
+    { src: plat5, alt: "Scampis sautés à la sauce basilic piquante" },
+    { src: plat6, alt: "Scampis sautés sauce Thaï" },
+    { src: plat7, alt: "Scampis sautés au poivre et sel" },
+    { src: plat8, alt: "Beignets de scampis à la sauce aigre-douce" },
+];
+
 export default function PhotosComponent() {
     return (
-        <>
-            <section className="p-6 sm:p-12 h-fit bg-gray-1150 scroll-mt-16" id="Gallerie">
-                <div className="ml-6 sm:ml-12 mb-8">
-                    <div className="mb-2 flex items-center space-x-4">
-                        <h1 className="text-sm font-semibold text-gray-400">GALLERIE</h1>
-                        <div className="border-t border-gray-400 w-28"></div>
-                    </div>
-                    <h1 className="font-mermaid text-5xl text-orange-1050">Quelques photos du restaurant</h1>
+        <section className="p-6 sm:p-12 h-fit bg-gray-1150 scroll-mt-16" id="Gallerie">
+            <div className="ml-6 sm:ml-12 mb-8">
+                <div className="mb-2 flex items-center space-x-4">
+                    <p className="text-sm font-semibold text-gray-400">GALLERIE</p>
+                    <div className="border-t border-gray-400 w-28"></div>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <div className="aspect-w-1 aspect-h-1">
-                        <img src={plat1} alt="plat1" className="w-full h-full object-cover"/>
+                <h2 className="font-mermaid text-5xl text-orange-1050">Quelques photos du restaurant</h2>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                {photos.map((photo) => (
+                    <div key={photo.alt} className="aspect-w-1 aspect-h-1">
+                        <img
+                            src={photo.src}
+                            alt={photo.alt}
+                            loading="lazy"
+                            className="w-full h-full object-cover"
+                        />
                     </div>
-                    <div className="aspect-w-1 aspect-h-1">
-                        <img src={plat2} alt="plat2" className="w-full h-full object-cover"/>
-                    </div>
-                    <div className="aspect-w-1 aspect-h-1">
-                        <img src={plat3} alt="plat3" className="w-full h-full object-cover"/>
-                    </div>
-                    <div className="aspect-w-1 aspect-h-1">
-                        <img src={plat4} alt="plat4" className="w-full h-full object-cover"/>
-                    </div>
-                    <div className="aspect-w-1 aspect-h-1">
-                        <img src={plat5} alt="plat5" className="w-full h-full object-cover"/>
-                    </div>
-                    <div className="aspect-w-1 aspect-h-1">
-                        <img src={plat6} alt="plat6" className="w-full h-full object-cover"/>
-                    </div>
-                    <div className="aspect-w-1 aspect-h-1">
-                        <img src={plat7} alt="plat7" className="w-full h-full object-cover"/>
-                    </div>
-                    <div className="aspect-w-1 aspect-h-1">
-                        <img src={plat8} alt="plat8" className="w-full h-full object-cover"/>
-                    </div>
-                </div>
-            </section>
-        </>
+                ))}
+            </div>
+        </section>
     );
 }

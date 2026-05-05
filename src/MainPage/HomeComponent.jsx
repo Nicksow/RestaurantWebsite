@@ -3,9 +3,9 @@ import restaurantImage from "../Files/restaurantImage.jpg";
 import {useEffect, useState} from "react";
 import { useInView } from 'react-intersection-observer';
 import { Bars3Icon, XMarkIcon ,PhoneIcon } from '@heroicons/react/24/outline';
+import { PHONE_NUMBER} from '../constants';
 
 export default function HomeComponent(){
-    const phoneNumber ="+32 69 58 14 88";
     const tabs = ["Accueil", "A propos", "Menu","Gallerie", "Contact"];
     const [fadeIn, setFadeIn] = useState(true);
     const [isOpen, setIsOpen] = useState(false);
@@ -28,7 +28,11 @@ export default function HomeComponent(){
                         <img src={logo} className=" z-10" alt="logo restaurant"/>
                     </a>
                     <div className="lg:hidden flex items-center px-4 z-10 flex-1 justify-end mr-8">
-                        <button onClick={() => setIsOpen(!isOpen)} className="text-white focus:outline-none">
+                        <button
+                            onClick={() => setIsOpen(!isOpen)}
+                            className="text-white focus:outline-none"
+                            aria-label={isOpen ? "Fermer le menu" : "Ouvrir le menu"}
+                        >
                             {isOpen ? <XMarkIcon className="w-6 h-6" color="white"/> :
                                 <Bars3Icon className="w-6 h-6" color="white"/>}
                         </button>
@@ -43,10 +47,10 @@ export default function HomeComponent(){
                         ))}
                     </ul>
 
-                    <a href={`tel:${phoneNumber}`}
+                    <a href={`tel:${PHONE_NUMBER}`}
                        className="lg:flex flex-row text-white-1050 bg-orange-1050 m-3 p-1 rounded-3xl hidden mr-16 no-underline">
                         <PhoneIcon color="white" className="w-6 mr-2 ml-4"/>
-                        <h1 className="mr-4 text-lg font-medium">Nous contacter</h1>
+                        <span className="mr-4 text-lg font-medium">Nous contacter</span>
                     </a>
                 </div>
 
@@ -64,7 +68,7 @@ export default function HomeComponent(){
                                 </nav>
                             ))}
                         </ul>
-                        <a href={`tel:${phoneNumber}`} className="flex flex-row text-white-1050 bg-orange-1050 my-4 w-56 p-1 rounded-3xl m-auto">
+                        <a href={`tel:${PHONE_NUMBER}`} className="flex flex-row text-white-1050 bg-orange-1050 my-4 w-56 p-1 rounded-3xl m-auto">
                             <PhoneIcon color="white" className="w-6 mr-2 ml-4"/>
                             <h1 className="mr-4 text-lg font-medium ">Nous contacter</h1>
                         </a>
