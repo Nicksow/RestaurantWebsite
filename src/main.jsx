@@ -1,18 +1,25 @@
-import React, { Suspense, lazy } from 'react'
+import React from 'react'
 import ReactDOM from 'react-dom/client'
 import './index.css'
 import MainPage from "./MainPage/MainPage.jsx";
+import TakeawayMenuPage from "./MenuPage/TakeawayMenuPage.jsx";
+import OnSiteMenuPage from "./MenuPage/OnSiteMenuPage.jsx";
+import NewYearMenuPage from "./MenuPage/NewYearMenuPage.jsx";
+import AdminPage from "./AdminPage/AdminPage.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-
-const TakeawayMenuPage = lazy(() => import("./MenuPage/TakeawayMenuPage.jsx"));
-const OnSiteMenuPage = lazy(() => import("./MenuPage/OnSiteMenuPage.jsx"));
-const NewYearMenuPage = lazy(() => import("./MenuPage/NewYearMenuPage.jsx"));
+import ScrollToTop from "./ScrollToTop.jsx";
 
 const router = createBrowserRouter([
-    { path: "/", element: <MainPage /> },
-    { path: "/MenuAEmporter", element: <Suspense fallback={null}><TakeawayMenuPage /></Suspense> },
-    { path: "/Menu", element: <Suspense fallback={null}><OnSiteMenuPage /></Suspense> },
-    { path: "/MenuNouvelAn", element: <Suspense fallback={null}><NewYearMenuPage /></Suspense> },
+    {
+        element: <ScrollToTop />,
+        children: [
+            { path: "/", element: <MainPage /> },
+            { path: "/MenuAEmporter", element: <TakeawayMenuPage /> },
+            { path: "/Menu", element: <OnSiteMenuPage /> },
+            { path: "/MenuNouvelAn", element: <NewYearMenuPage /> },
+            { path: "/admin", element: <AdminPage /> },
+        ],
+    },
 ]);
 
 const root = ReactDOM.createRoot(document.getElementById('root'));

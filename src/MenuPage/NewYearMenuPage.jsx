@@ -1,12 +1,13 @@
 import logo from "../Files/logo-restau.png";
 import { PhoneIcon, ChevronLeftIcon } from "@heroicons/react/24/outline/index.js";
 import { useNavigate } from "react-router-dom";
-import data from '../Files/data.json';
+import { useMenuData } from '../hooks/useMenuData';
 import ContactSection from '../MainPage/ContactSection';
 import { PHONE_NUMBER } from '../constants';
 
 export default function NewYearMenuPage() {
     const navigate = useNavigate();
+    const menuData = useMenuData('newyear');
     return (
         <>
             <div className="h-16 flex flex-row justify-between fixed top-0 w-full z-20 bg-black bg-opacity-75 border-b-2 border-gray-700">
@@ -34,32 +35,32 @@ export default function NewYearMenuPage() {
                     <div className="flex items-center space-x-4 justify-center mb-4">
                         <div className="border-t border-gray-400 w-12"></div>
                         <div className="flex flex-col">
-                            <h2 className="text-center font-mermaid text-2xl">Menu 68€/pers</h2>
+                            <h2 className="text-center font-mermaid text-2xl">Menu {menuData.pricePerPerson}€/pers</h2>
                             <p className="text-center font-mermaid text-2xl">min 2 pers</p>
                         </div>
                         <div className="border-t border-gray-400 w-12"></div>
                     </div>
                     <ul>
                         <li className="text-white-1050 flex flex-col mb-2 text-center">
-                            <p className="flex-1 mb-2">{data.NewYearMenu.aperitif}</p>
+                            <p className="flex-1 mb-2">{menuData.aperitif}</p>
                             <p className="flex-1 my-2 text-xl font-mermaid">Entrée n°1</p>
                             <p className="flex-1 mb-2">
-                                &quot;{data.NewYearMenu.firstCourse.name}&quot;
+                                &quot;{menuData.firstCourse.name}&quot;
                                 <br />
-                                <span className="text-xs font-normal">{data.NewYearMenu.firstCourse.description}</span>
+                                <span className="text-xs font-normal">{menuData.firstCourse.description}</span>
                             </p>
                             <p className="flex-1 my-2 text-xl font-mermaid">Entrée n°2</p>
                             <p className="flex-1 mb-2">
-                                &quot;{data.NewYearMenu.secondCourse.name}&quot;
+                                &quot;{menuData.secondCourse.name}&quot;
                                 <br />
-                                <span className="text-xs font-normal">{data.NewYearMenu.secondCourse.description}</span>
+                                <span className="text-xs font-normal">{menuData.secondCourse.description}</span>
                             </p>
                             <p className="flex-1 my-2 text-xl font-mermaid">Plat n°1</p>
-                            <p className="flex-1 mb-2">{data.NewYearMenu.thirdCourse}</p>
+                            <p className="flex-1 mb-2">{menuData.thirdCourse}</p>
                             <p className="flex-1 my-2 text-xl font-mermaid">Plat n°2</p>
-                            <p className="flex-1 mb-2">{data.NewYearMenu.fourthCourse}</p>
+                            <p className="flex-1 mb-2">{menuData.fourthCourse}</p>
                             <p className="flex-1 my-2 text-xl font-mermaid">Dessert</p>
-                            <p className="flex-1 mb-2">{data.NewYearMenu.dessert}</p>
+                            <p className="flex-1 mb-2">{menuData.dessert}</p>
                         </li>
                         <p className="text-center mb-2 text-xl font-bold">Veuillez réserver à l&apos;avance.</p>
                     </ul>
