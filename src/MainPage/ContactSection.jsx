@@ -6,7 +6,7 @@ import { PHONE_NUMBER, ADDRESS, FACEBOOK_URL, MAPS_EMBED_URL } from '../constant
 export default function ContactSection({ bgClass = 'bg-gray-1150', id }) {
     return (
         <>
-            <section className={`p-6 sm:p-12 h-1000 lg:h-700 ${bgClass} scroll-mt-16`} id={id}>
+            <section className={`p-6 sm:p-12 ${bgClass} scroll-mt-16`} id={id}>
                 <div className="ml-6 sm:ml-12">
                     <div className="mb-2 flex items-center space-x-4">
                         <p className="text-sm font-semibold text-gray-400">CONTACT</p>
@@ -27,7 +27,7 @@ export default function ContactSection({ bgClass = 'bg-gray-1150', id }) {
                             </div>
                         ))}
                     </div>
-                    <div className="flex flex-col flex-1 m-8 h-300 lg:h-500">
+                    <div className="flex flex-col flex-1 m-8 min-h-64 lg:h-96">
                         <div className="mb-8">
                             <h3 className="text-2xl font-bold text-orange-1050 mb-4">Où nous trouver</h3>
                             <p className="text-xl text-white-1050">{ADDRESS}</p>
@@ -51,9 +51,6 @@ export default function ContactSection({ bgClass = 'bg-gray-1150', id }) {
                     </div>
                 </div>
             </section>
-            <div className="h-12 bg-black text-white-1050 text-center content-center">
-                <p>© Restaurant Shanghai - Tous droits réservés</p>
-            </div>
         </>
     );
 }

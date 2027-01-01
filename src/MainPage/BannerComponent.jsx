@@ -18,7 +18,7 @@ export default function Banner() {
     if (!config.enabled || dismissed) return null;
 
     return (
-        <div className="fixed top-0 left-0 w-full bg-orange-1050 text-black p-4 text-center z-50">
+        <div className="fixed top-0 left-0 w-full bg-orange-1050 text-black p-4 text-center z-50 animate-slide-down">
             {config.text.split('\n').map((line, i) => (
                 <p key={i} className="m-0">{line}</p>
             ))}
